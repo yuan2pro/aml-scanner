@@ -41,3 +41,27 @@ application-local.yml
 *.bak
 *.original
 *.backup
+
+# Database files (keep schema, ignore data)
+data/*.db
+data/*.mv.db
+data/h2/
+data/sqlite/
+*.db
+*.mv.db
+
+# Test coverage
+.coverage
+htmlcov/
+target/site/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.env.python
